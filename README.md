@@ -1,0 +1,2 @@
+# Smart-ploughing-system-with-automatic-time-and-rent-calculation-
+This project presents a smart tractor monitoring and automatic billing system designed for agricultural ploughing operations.  ➤ In traditional farming, tractor rental charges are calculated manually without accurate measurement of actual working time. The proposed system introduces an automated solution using sensors and a microcontroller .
